@@ -50,9 +50,24 @@ nav {
     box-shadow: 0 4px 10px rgba(0, 0, 0, 0.40);
     transition: 1s ease;
 }
+.hamburger {
+    display: none;
+    flex-direction: column;
+    gap: 5px;
+    cursor: pointer;
+}
+.hamburger span {
+    width: 25px;
+    height: 3px;
+    background-color: #E75480;
+    transition: all 0.3s;
+    border-radius: 3px;
+
+}
 .section1 {
     width: 100%;
-    height: 100vh;
+    height: auto;
+    min-height: 100vh;
     background-image: url(images/Pink\ aura\ wallpaper.jpg);
     background-repeat: no-repeat;
     background-size: cover;
@@ -128,7 +143,8 @@ nav {
 }
 .section2 {
     width: 100%;
-    height: 100vh;
+    height: auto;
+    min-height: 100vh;
 }
 .service-grid {
     display: grid;
@@ -225,7 +241,8 @@ nav {
 }
 .section3 {
     width: 100%;
-    height: 100vh;
+    height: auto;
+    min-height: 100vh;
 }
 .skill-head {
     text-align: center;
@@ -276,7 +293,8 @@ nav {
 }
 .section4 {
     width: 100%;
-    height: 100vh;
+    height: auto;
+    min-height: 100vh;
     background-color: #333333;
 }
 .about-head h1 {
@@ -322,7 +340,8 @@ nav {
 }
 .section5 {
     width: 100%;
-    height: 100vh;
+    height: auto;
+    min-height: 100vh;
 }
 .project-head {
     text-align: center;
@@ -331,9 +350,11 @@ nav {
     padding-top: 1rem;
     padding-bottom: 20px;
     color: #333333;
+    font-size: 40px;
 }
 .project-head p {
     color: #333333;
+    font-size: 15px;
 }
 .project-grid {
     display: grid;
@@ -366,6 +387,84 @@ nav {
     background-color: #ffffff;
     color: #333333;
     cursor: pointer;
+}
+@media (max-width: 768px) {
+    .hamburger {
+        display: flex;
+    }
+    .navlinks {
+        position: absolute;
+        top: 70px;
+        left: 0;
+        right : 0;
+        background: #cd1869;
+        flex-direction: column;
+        padding: 1rem;
+        gap: 0;
+        max-height: 0;
+        overflow: hidden;
+    }
+    .navlinks.active {
+        max-height: 400px;
+    }
+    .navlinks li {
+        padding: 1rem;
+    }
+    .head-flex {
+        display: grid;
+        grid-template-columns: 1fr;
+        margin: 0;
+        padding: 0;
+    }
+    .flex1 h1 {
+        font-size: 40px;
+    }
+    .flex1 p {
+        font-size: 17px;
+    }
+    .service-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        padding: 0;
+        margin-top: 20px;
+    }
+    .service-btn {
+        margin-top: 20px;
+    }
+    .skill-head h1 {
+        font-size: 29px;
+    }
+    .skill-head p {
+        font-size: 17px;
+    }
+    .skill-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+    }
+    .about-head h1 {
+        font-size: 27px;
+    }
+    .about-flex {
+        flex-direction: column;
+        padding: 0;
+    }
+    .about-btn {
+        margin-bottom: 10px;
+    }
+    .project-head h1 {
+        font-size: 27px;
+    }
+    .project-head p {
+        font-size: 18px;
+    }
+    .project-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        padding: 0;
+    }
+    .project-btn {
+        margin-top: 20px;
+    }
 }
 
 
