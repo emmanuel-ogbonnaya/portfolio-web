@@ -422,6 +422,9 @@ nav {
     .flex1 p {
         font-size: 17px;
     }
+    .flex2 img {
+        width: 380px;
+    }
     .service-grid {
         display: grid;
         grid-template-columns: 1fr;
