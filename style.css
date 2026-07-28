@@ -169,7 +169,7 @@ nav {
     border: none;
     background-color: #cd1869;
     padding: 20px;
-    border-radius: 30px;
+    border-radius: 50px 10px;
     box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.50);
     color: #ffffff;
 }
@@ -177,7 +177,7 @@ nav {
     border: none;
     background-color: #ffffff;
     padding: 20px;
-    border-radius: 30px;
+    border-radius: 10px 50px;
     box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.50);
     color: #cd1869;
 }
@@ -185,7 +185,7 @@ nav {
     border: none;
     background-color: #cd1869;
     padding: 20px;
-    border-radius: 30px;
+    border-radius: 50px 10px;
     box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.50);
     color: #ffffff;
 }
@@ -193,7 +193,7 @@ nav {
     border: none;
     background-color: #ffffff;
     padding: 20px;
-    border-radius: 30px;
+    border-radius: 10px 50px;
     box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.50);
     color: #cd1869;
 }
@@ -201,7 +201,7 @@ nav {
     border: none;
     background-color: #cd1869;
     padding: 20px;
-    border-radius: 30px;
+    border-radius: 50px 10px;
     box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.50);
     color: #ffffff;
 }
@@ -209,7 +209,7 @@ nav {
     border: none;
     background-color: #ffffff;
     padding: 20px;
-    border-radius: 30px;
+    border-radius: 10px 50px;
     box-shadow: 4px 4px 10px rgba(0, 0, 0, 0.50);
     color: #cd1869;
 }
@@ -467,6 +467,32 @@ nav {
     }
     .project-btn {
         margin-top: 20px;
+    }
+}
+@media (max-width: 992px) {
+    .head-flex {
+        flex-direction: column;
+        margin: 0;
+        padding: 0;
+    }
+    .service-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        padding: 0;
+        margin-top: 20px;
+    }
+    .skill-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .about-flex {
+        flex-direction: column;
+        padding: 0;
+    }
+    .project-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        padding: 0;
     }
 }
 
